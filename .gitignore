@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+
+# Data (don't commit frames or model weights)
+data/
+checkpoints/
+
+# Docker volumes
+postgres_data/
+redis_data/
